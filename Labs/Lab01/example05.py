@@ -1,0 +1,1 @@
+total_seconfs = int(input("Enter video duration in second: "))
